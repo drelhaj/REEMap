@@ -1,0 +1,7 @@
+﻿scheme,model,reference,countries,mean_delta_auc,auc_low,auc_high,mean_delta_r20,r20_low,r20_high,eligible_new_countries,complete_country_coverage,interpretation
+fixed_Asian_development,validated_blend_AllRegions_ensemble,tree_structured_multiscale,6,0.0,0.0,0.0,0.0,0.0,0.0,6,True,not established
+fixed_Asian_development,validated_blend_AllRegions_ensemble,validated_blend_tfidf,6,0.0,0.0,0.0,0.0,0.0,0.0,6,True,not established
+fixed_Asian_development,validated_blend_AllRegions_ensemble,validated_blend_random,6,0.0,0.0,0.0,0.0,0.0,0.0,6,True,not established
+fixed_Asian_development,validated_blend_AllRegions_ensemble,validated_blend_Generic_DistilBERT,6,0.0,0.0,0.0,0.0,0.0,0.0,6,True,not established
+fixed_Asian_development,validated_blend_AllRegions_ensemble,validated_blend_Original,6,0.0,0.0,0.0,0.0,0.0,0.0,6,True,not established
+fixed_Asian_development,validated_blend_AllRegions_ensemble,density_broad_local,6,0.0030766908762353946,-0.02722932078318729,0.04257079203308282,0.012570616837638363,-0.05411434583929236,0.10327267995745747,6,True,not established

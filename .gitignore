@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+*.pyc
+*.pt
+*.safetensors
+/reproduced/
+/main.aux
+/main.log
+/main.out

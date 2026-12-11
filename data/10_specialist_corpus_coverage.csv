@@ -1,0 +1,5 @@
+﻿domain,split,articles,words
+ree,train,81,21723
+general,train,242,64209
+ree,validation,24,7250
+test,test,120,32498

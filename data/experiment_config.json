@@ -1,0 +1,32 @@
+{
+  "base_model": "C:\\minerals-vietnam\\GeoCorpus\\models\\Canadian_DistilBERT",
+  "data_dir": "C:\\minerals-vietnam\\GeoCorpus\\processed\\nlp\\regional",
+  "conditions": [
+    "Asia",
+    "NorthAmerica_balanced",
+    "AllRegions_balanced"
+  ],
+  "seeds": [
+    42,
+    123
+  ],
+  "max_epochs": 12,
+  "min_epochs": 3,
+  "patience": 3,
+  "train_examples_per_epoch": 11215,
+  "batch_size": 4,
+  "gradient_accumulation": 8,
+  "max_length": 128,
+  "learning_rate": 2e-05,
+  "weight_decay": 0.01,
+  "validation_descriptions_per_region": 300,
+  "validation_selection": "Asia loss for Asia; mean Canada/USA loss for NorthAmerica; mean 3-region loss for AllRegions",
+  "evaluation": "fixed 15% masked tokens; all replaced by [MASK] at evaluation",
+  "training_corruption": "80% MASK / 10% random / 10% unchanged",
+  "caveats": [
+    "Canadian training text may overlap source material",
+    "OpenMindat locality descriptions are not independent map-unit descriptions",
+    "Canada is oversampled with replacement in balanced training",
+    "No prospectivity prediction is evaluated here"
+  ]
+}

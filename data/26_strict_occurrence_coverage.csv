@@ -1,0 +1,5 @@
+﻿country,target,source_groups,matched_groups,coverage
+Australia,strict_hardrock,59,58,0.9830508474576272
+Australia,strict_carbonatite_alkaline,16,16,1.0
+USA,strict_hardrock,56,47,0.8392857142857143
+USA,strict_carbonatite_alkaline,24,17,0.7083333333333334

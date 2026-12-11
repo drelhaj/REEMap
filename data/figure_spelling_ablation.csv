@@ -1,0 +1,10 @@
+trained_on,tested_on,original,normalised,change_pp
+Asia,Asia,0.8473,0.8478,0.05
+Asia,Canada,0.7929,0.7935,0.0601
+Asia,USA,0.7179,0.7175,-0.037
+Canada,Asia,0.7902,0.7904,0.0277
+Canada,Canada,0.8885,0.8887,0.0168
+Canada,USA,0.7662,0.7644,-0.1795
+USA,Asia,0.746,0.7483,0.2293
+USA,Canada,0.7915,0.7979,0.6429
+USA,USA,0.9101,0.9099,-0.023

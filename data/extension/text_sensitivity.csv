@@ -1,0 +1,3 @@
+﻿population,texts,passages,keyword,broad,context,strict,no_sc,negated,main_focus_proxy,context_passages,strict_passages,near_candidates,context_rate
+exclude_known_masked_reference_unknown,191095,4502891,11799,13392,6854,4300,6827,419,416,31909,14251,3714,0.035866977157958085
+long_form_candidates,34253,4346012,10747,11842,6085,3864,6061,419,416,31140,13815,3703,0.17764867310892477

@@ -1,0 +1,13 @@
+﻿fold,target,reason,train,test
+Australia_quadrant0,strict_carbonatite_alkaline,Insufficient groups,9,7
+Australia_quadrant1,strict_hardrock,Insufficient groups,41,5
+Australia_quadrant1,strict_carbonatite_alkaline,Insufficient groups,13,2
+Australia_quadrant2,strict_carbonatite_alkaline,Insufficient groups,9,5
+Australia_quadrant3,strict_hardrock,Insufficient groups,47,9
+Australia_quadrant3,strict_carbonatite_alkaline,Insufficient groups,14,2
+USA_quadrant0,strict_carbonatite_alkaline,Insufficient groups,7,9
+USA_quadrant1,strict_hardrock,Insufficient groups,42,4
+USA_quadrant1,strict_carbonatite_alkaline,Insufficient groups,15,1
+USA_quadrant2,strict_carbonatite_alkaline,Insufficient groups,7,6
+USA_quadrant3,strict_hardrock,Insufficient groups,40,3
+USA_quadrant3,strict_carbonatite_alkaline,Insufficient groups,15,1

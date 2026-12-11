@@ -1,0 +1,3 @@
+country,unique_descriptions,words,mean_words,at_least_20_words,at_least_50_words,at_least_100_words,indicator_matches
+Australia,5374,65388,12.16747301823595,912,0,0,218
+USA,6192,238153,38.46140180878553,2985,1294,566,166

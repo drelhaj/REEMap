@@ -1,0 +1,10 @@
+trained_on,tested_on,mean_coverage,sd_coverage,repeats,train_descriptions_per_repeat,vocabulary_cap,test_descriptions_per_repeat
+Asia,Asia,0.8477,0.0062,10,3000,3000,456
+Asia,Canada,0.7931,0.002,10,3000,3000,456
+Asia,USA,0.7192,0.0059,10,3000,3000,456
+Canada,Asia,0.7887,0.0068,10,3000,3000,456
+Canada,Canada,0.8887,0.0005,10,3000,3000,456
+Canada,USA,0.7671,0.0102,10,3000,3000,456
+USA,Asia,0.7441,0.0069,10,3000,3000,456
+USA,Canada,0.7927,0.0049,10,3000,3000,456
+USA,USA,0.9123,0.0027,10,3000,3000,456

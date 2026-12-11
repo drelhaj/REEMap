@@ -1,0 +1,11 @@
+﻿model,status,dimension,revision
+Original,COMPLETE,768,None
+Generic,COMPLETE,768,None
+Asia_seed42,COMPLETE,768,None
+Asia_seed123,COMPLETE,768,None
+NorthAmerica_balanced_seed42,COMPLETE,768,None
+NorthAmerica_balanced_seed123,COMPLETE,768,None
+AllRegions_balanced_seed42,COMPLETE,768,None
+AllRegions_balanced_seed123,COMPLETE,768,None
+BGE_M3,COMPLETE,1024,None
+Qwen3,COMPLETE,1024,None

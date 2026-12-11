@@ -1,0 +1,7 @@
+condition,held_out,training_groups,test_groups,success_curve_auc,ci_low,ci_high,recall_at_20pct_area,area_null_p
+All hard rock,China,97,67,0.616,0.548,0.68,0.333,0.0008
+All hard rock,Kazakhstan,112,52,0.726,0.664,0.788,0.548,0.0002
+All hard rock,Mongolia,119,45,0.665,0.583,0.745,0.434,0.0002
+Carbonatite / alkaline,China,41,48,0.613,0.541,0.682,0.264,0.0054
+Carbonatite / alkaline,Kazakhstan,71,18,0.787,0.68,0.879,0.75,0.0002
+Carbonatite / alkaline,Mongolia,66,23,0.643,0.532,0.742,0.338,0.0076

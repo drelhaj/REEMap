@@ -1,0 +1,25 @@
+{
+  "concepts": {
+    "carbonatite": [
+      "\\bcarbonatit\\w*\\b|\\bfeniti[sz]\\w*\\b",
+      "carbonate-dominated magmatic intrusion with calcite and dolomite, metasomatic alteration of surrounding rocks, mantle-derived magma"
+    ],
+    "alkaline": [
+      "\\b(?:peralkalin\\w*|alkalin\\w*|syenit\\w*|nepheline)\\b",
+      "alkali-rich intrusive igneous system, feldspathoids, magmatic differentiation and enrichment of incompatible elements"
+    ],
+    "weathering": [
+      "\\b(?:ion[ -]adsorp\\w*|regolith\\w*|laterit\\w*|saprolit\\w*|weather\\w*)\\b",
+      "chemical breakdown of parent granite, clay-rich residual soil and mobilisation and retention of dissolved elements"
+    ],
+    "placer": [
+      "\\b(?:paleo?placer\\w*|placer\\w*|heavy[ -]mineral sands?|alluv\\w*|fluvial)\\b",
+      "mechanical sorting and accumulation of dense resistant mineral grains in river or coastal sediment"
+    ]
+  },
+  "sources": [
+    "https://doi.org/10.3133/sir20105070J",
+    "https://pubs.usgs.gov/publication/pp1802O"
+  ],
+  "description": "Illustrative author-defined weak concept cues, not validated deposit labels"
+}

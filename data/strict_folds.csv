@@ -1,0 +1,11 @@
+﻿fold,kind,train_cells,test_cells,train_pairs,test_pairs
+Australia_to_USA,country,12844,12600,3950,4680
+USA_to_Australia,country,12600,12844,4680,3950
+Australia_quadrant0,blocked,8644,3246,3308,512
+Australia_quadrant1,blocked,8921,3121,2480,1293
+Australia_quadrant2,blocked,8836,3068,2820,915
+Australia_quadrant3,blocked,8618,3409,2264,1499
+USA_quadrant0,blocked,8653,3175,3756,797
+USA_quadrant1,blocked,8688,3100,3112,1353
+USA_quadrant2,blocked,8720,3103,3443,1104
+USA_quadrant3,blocked,8614,3222,2676,1839

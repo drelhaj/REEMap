@@ -1,0 +1,3 @@
+country,polygon_records,polygons_with_text,polygon_text_coverage_pct,polygons_with_ambiguous_unit_text,unit_keys_with_text,unit_keys_with_multiple_texts
+Australia,242703,242703,100.0,0,5710,0
+USA,313732,305757,97.45802149605396,0,6627,0

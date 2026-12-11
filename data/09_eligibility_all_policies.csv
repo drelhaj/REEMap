@@ -1,0 +1,1057 @@
+﻿support_km,policy,country,continent,valid_groups,matched_groups,group_coverage,map_area_coverage,train_eligible,primary_test_eligible,reason
+25,strict_hardrock,Argentina,South America,10,10,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Australia,Oceania,59,59,1.0,0.9966365716986446,True,True,eligible
+25,strict_hardrock,Brazil,South America,37,37,1.0,0.9942656682183094,True,True,eligible
+25,strict_hardrock,Canada,North America,108,107,0.9907407407407407,0.9875125114399312,True,True,eligible
+25,strict_hardrock,China,Asia,67,66,0.9850746268656716,0.9861646299923359,True,True,eligible
+25,strict_hardrock,Finland,Europe,28,25,0.8928571428571429,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Greece,Europe,1,1,1.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Greenland,North America,23,21,0.9130434782608695,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,India,Asia,16,16,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Indonesia,Asia,2,2,1.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Kazakhstan,Asia,35,35,1.0,0.9771641928643865,True,True,eligible
+25,strict_hardrock,Kyrgyzstan,Asia,15,15,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Malaysia,Asia,1,1,1.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Mongolia,Asia,44,44,1.0,0.9858033573141487,True,True,eligible
+25,strict_hardrock,Mozambique,Africa,20,20,1.0,0.9787247454849182,True,False,eligible
+25,strict_hardrock,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Norway,Europe,27,24,0.8888888888888888,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Russia,Europe,103,103,1.0,0.9878858155766461,True,True,eligible
+25,strict_hardrock,South Korea,Asia,3,3,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Sri Lanka,Asia,3,3,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Sweden,Europe,35,34,0.9714285714285714,0.9919082939986514,True,True,eligible
+25,strict_hardrock,Tajikistan,Asia,15,14,0.9333333333333333,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,Thailand,Asia,8,8,1.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+25,strict_hardrock,United States of America,North America,56,56,1.0,0.9673329812516503,True,True,eligible
+25,strict_hardrock,Uzbekistan,Asia,20,20,1.0,0.9364300451681258,True,False,eligible
+25,strict_hardrock,Vietnam,Asia,3,3,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Argentina,South America,11,11,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Australia,Oceania,59,59,1.0,0.9966365716986446,True,True,eligible
+25,inclusive_hardrock,Brazil,South America,37,37,1.0,0.9942656682183094,True,True,eligible
+25,inclusive_hardrock,Canada,North America,109,108,0.9908256880733946,0.9875125114399312,True,True,eligible
+25,inclusive_hardrock,China,Asia,68,67,0.9852941176470589,0.9861646299923359,True,True,eligible
+25,inclusive_hardrock,Finland,Europe,29,26,0.896551724137931,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Greece,Europe,1,1,1.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Greenland,North America,23,21,0.9130434782608695,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,India,Asia,18,18,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Indonesia,Asia,2,2,1.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Kazakhstan,Asia,51,51,1.0,0.9771641928643865,True,True,eligible
+25,inclusive_hardrock,Kyrgyzstan,Asia,25,25,1.0,0.9599246231155779,True,False,eligible
+25,inclusive_hardrock,Malaysia,Asia,1,1,1.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Mongolia,Asia,45,45,1.0,0.9858033573141487,True,True,eligible
+25,inclusive_hardrock,Mozambique,Africa,21,21,1.0,0.9787247454849182,True,False,eligible
+25,inclusive_hardrock,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Norway,Europe,27,24,0.8888888888888888,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Russia,Europe,103,103,1.0,0.9878858155766461,True,True,eligible
+25,inclusive_hardrock,South Korea,Asia,3,3,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Sri Lanka,Asia,3,3,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,Sweden,Europe,35,34,0.9714285714285714,0.9919082939986514,True,True,eligible
+25,inclusive_hardrock,Tajikistan,Asia,24,23,0.9583333333333334,0.9991223450939091,True,False,eligible
+25,inclusive_hardrock,Thailand,Asia,8,8,1.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+25,inclusive_hardrock,United States of America,North America,56,56,1.0,0.9673329812516503,True,True,eligible
+25,inclusive_hardrock,Uzbekistan,Asia,26,26,1.0,0.9364300451681258,True,False,eligible
+25,inclusive_hardrock,Vietnam,Asia,3,3,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+25,strict_all,Argentina,South America,23,22,0.9565217391304348,0.9887285075576342,True,False,eligible
+25,strict_all,Australia,Oceania,244,232,0.9508196721311475,0.9966365716986446,True,True,eligible
+25,strict_all,Brazil,South America,99,90,0.9090909090909091,0.9942656682183094,True,True,eligible
+25,strict_all,Canada,North America,151,150,0.9933774834437086,0.9875125114399312,True,True,eligible
+25,strict_all,China,Asia,182,174,0.9560439560439561,0.9861646299923359,True,True,eligible
+25,strict_all,Finland,Europe,31,28,0.9032258064516129,0.9956292388847023,True,False,eligible
+25,strict_all,Greece,Europe,21,18,0.8571428571428571,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+25,strict_all,Greenland,North America,24,22,0.9166666666666666,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+25,strict_all,India,Asia,75,66,0.88,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+25,strict_all,Indonesia,Asia,43,39,0.9069767441860465,0.9735096712821055,True,True,eligible
+25,strict_all,Kazakhstan,Asia,77,76,0.987012987012987,0.9771641928643865,True,True,eligible
+25,strict_all,Kyrgyzstan,Asia,27,27,1.0,0.9599246231155779,True,False,eligible
+25,strict_all,Malaysia,Asia,32,31,0.96875,0.9884953072963972,True,True,eligible
+25,strict_all,Mongolia,Asia,56,56,1.0,0.9858033573141487,True,True,eligible
+25,strict_all,Mozambique,Africa,40,38,0.95,0.9787247454849182,True,True,eligible
+25,strict_all,New Zealand,Oceania,21,12,0.5714285714285714,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+25,strict_all,Norway,Europe,28,24,0.8571428571428571,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+25,strict_all,Russia,Europe,111,111,1.0,0.9878858155766461,True,True,eligible
+25,strict_all,South Korea,Asia,25,21,0.84,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+25,strict_all,Sri Lanka,Asia,26,22,0.8461538461538461,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+25,strict_all,Sweden,Europe,38,36,0.9473684210526315,0.9919082939986514,True,True,eligible
+25,strict_all,Tajikistan,Asia,24,22,0.9166666666666666,0.9991223450939091,True,False,eligible
+25,strict_all,Thailand,Asia,23,22,0.9565217391304348,0.9968605100463679,True,False,eligible
+25,strict_all,United States of America,North America,121,121,1.0,0.9673329812516503,True,True,eligible
+25,strict_all,Uzbekistan,Asia,36,36,1.0,0.9364300451681258,True,True,eligible
+25,strict_all,Vietnam,Asia,34,30,0.8823529411764706,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Argentina,South America,6,6,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Australia,Oceania,16,16,1.0,0.9966365716986446,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Brazil,South America,22,22,1.0,0.9942656682183094,True,False,eligible
+25,strict_carbonatite_alkaline,Canada,North America,54,54,1.0,0.9875125114399312,True,True,eligible
+25,strict_carbonatite_alkaline,China,Asia,48,48,1.0,0.9861646299923359,True,True,eligible
+25,strict_carbonatite_alkaline,Finland,Europe,7,7,1.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Greece,Europe,0,0,0.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Greenland,North America,16,16,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,India,Asia,12,12,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Indonesia,Asia,0,0,0.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Kazakhstan,Asia,16,16,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Kyrgyzstan,Asia,8,8,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Malaysia,Asia,0,0,0.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Mongolia,Asia,22,22,1.0,0.9858033573141487,True,False,eligible
+25,strict_carbonatite_alkaline,Mozambique,Africa,5,5,1.0,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Norway,Europe,5,3,0.6,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Russia,Europe,85,85,1.0,0.9878858155766461,True,True,eligible
+25,strict_carbonatite_alkaline,South Korea,Asia,1,1,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Sri Lanka,Asia,1,1,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Sweden,Europe,4,3,0.75,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Tajikistan,Asia,5,5,1.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Thailand,Asia,0,0,0.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,United States of America,North America,24,24,1.0,0.9673329812516503,True,False,eligible
+25,strict_carbonatite_alkaline,Uzbekistan,Asia,2,2,1.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite_alkaline,Vietnam,Asia,2,2,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Argentina,South America,4,4,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Australia,Oceania,13,13,1.0,0.9966365716986446,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Brazil,South America,17,17,1.0,0.9942656682183094,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Canada,North America,32,32,1.0,0.9875125114399312,True,True,eligible
+25,strict_carbonatite,China,Asia,28,28,1.0,0.9861646299923359,True,False,eligible
+25,strict_carbonatite,Finland,Europe,5,5,1.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Greece,Europe,0,0,0.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Greenland,North America,6,6,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,India,Asia,11,11,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Indonesia,Asia,0,0,0.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Kazakhstan,Asia,1,1,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Kyrgyzstan,Asia,2,2,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Malaysia,Asia,0,0,0.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Mongolia,Asia,7,7,1.0,0.9858033573141487,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Mozambique,Africa,3,3,1.0,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Norway,Europe,2,1,0.5,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Russia,Europe,33,33,1.0,0.9878858155766461,True,True,eligible
+25,strict_carbonatite,South Korea,Asia,1,1,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Sri Lanka,Asia,1,1,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Sweden,Europe,1,1,1.0,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Tajikistan,Asia,0,0,0.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Thailand,Asia,0,0,0.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,United States of America,North America,16,16,1.0,0.9673329812516503,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Uzbekistan,Asia,0,0,0.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+25,strict_carbonatite,Vietnam,Asia,2,2,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Argentina,South America,2,2,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Australia,Oceania,3,3,1.0,0.9966365716986446,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Brazil,South America,5,5,1.0,0.9942656682183094,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Canada,North America,23,23,1.0,0.9875125114399312,True,False,eligible
+25,strict_alkaline,China,Asia,21,21,1.0,0.9861646299923359,True,False,eligible
+25,strict_alkaline,Finland,Europe,2,2,1.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Greece,Europe,0,0,0.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Greenland,North America,11,11,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,India,Asia,1,1,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Indonesia,Asia,0,0,0.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Kazakhstan,Asia,15,15,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Kyrgyzstan,Asia,6,6,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Malaysia,Asia,0,0,0.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Mongolia,Asia,15,15,1.0,0.9858033573141487,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Mozambique,Africa,2,2,1.0,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,New Zealand,Oceania,0,0,0.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Norway,Europe,3,2,0.6666666666666666,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Russia,Europe,53,53,1.0,0.9878858155766461,True,True,eligible
+25,strict_alkaline,South Korea,Asia,0,0,0.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Sri Lanka,Asia,0,0,0.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Sweden,Europe,3,2,0.6666666666666666,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Tajikistan,Asia,5,5,1.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Thailand,Asia,0,0,0.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,United States of America,North America,8,8,1.0,0.9673329812516503,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Uzbekistan,Asia,2,2,1.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+25,strict_alkaline,Vietnam,Asia,0,0,0.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Argentina,South America,13,12,0.9230769230769231,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Australia,Oceania,158,146,0.9240506329113924,0.9966365716986446,True,True,eligible
+25,strict_placer,Brazil,South America,55,46,0.8363636363636363,0.9942656682183094,True,True,eligible
+25,strict_placer,Canada,North America,7,7,1.0,0.9875125114399312,False,False,insufficient groups/coverage or map missing
+25,strict_placer,China,Asia,33,27,0.8181818181818182,0.9861646299923359,True,False,eligible
+25,strict_placer,Finland,Europe,0,0,0.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Greece,Europe,3,2,0.6666666666666666,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Greenland,North America,1,1,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+25,strict_placer,India,Asia,54,45,0.8333333333333334,0.9940225201749815,True,True,eligible
+25,strict_placer,Indonesia,Asia,34,29,0.8529411764705882,0.9735096712821055,True,False,eligible
+25,strict_placer,Kazakhstan,Asia,13,13,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Kyrgyzstan,Asia,0,0,0.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Malaysia,Asia,28,27,0.9642857142857143,0.9884953072963972,True,False,eligible
+25,strict_placer,Mongolia,Asia,2,2,1.0,0.9858033573141487,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Mozambique,Africa,20,18,0.9,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+25,strict_placer,New Zealand,Oceania,19,10,0.5263157894736842,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Norway,Europe,0,0,0.0,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Russia,Europe,3,3,1.0,0.9878858155766461,False,False,insufficient groups/coverage or map missing
+25,strict_placer,South Korea,Asia,22,18,0.8181818181818182,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Sri Lanka,Asia,21,17,0.8095238095238095,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Sweden,Europe,0,0,0.0,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Tajikistan,Asia,1,1,1.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Thailand,Asia,10,8,0.8,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+25,strict_placer,United States of America,North America,50,50,1.0,0.9673329812516503,True,True,eligible
+25,strict_placer,Uzbekistan,Asia,2,2,1.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+25,strict_placer,Vietnam,Asia,26,23,0.8846153846153846,0.9950030284675954,True,False,eligible
+50,strict_hardrock,Argentina,South America,10,10,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Australia,Oceania,59,59,1.0,0.9966365716986446,True,True,eligible
+50,strict_hardrock,Brazil,South America,37,37,1.0,0.9942656682183094,True,True,eligible
+50,strict_hardrock,Canada,North America,108,107,0.9907407407407407,0.9875125114399312,True,True,eligible
+50,strict_hardrock,China,Asia,67,66,0.9850746268656716,0.9861646299923359,True,True,eligible
+50,strict_hardrock,Finland,Europe,28,25,0.8928571428571429,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Greece,Europe,1,1,1.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Greenland,North America,23,21,0.9130434782608695,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,India,Asia,16,16,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Indonesia,Asia,2,2,1.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Kazakhstan,Asia,35,35,1.0,0.9771641928643865,True,True,eligible
+50,strict_hardrock,Kyrgyzstan,Asia,15,15,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Malaysia,Asia,1,1,1.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Mongolia,Asia,44,44,1.0,0.9858033573141487,True,True,eligible
+50,strict_hardrock,Mozambique,Africa,20,20,1.0,0.9787247454849182,True,False,eligible
+50,strict_hardrock,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Norway,Europe,27,24,0.8888888888888888,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Russia,Europe,103,103,1.0,0.9878858155766461,True,True,eligible
+50,strict_hardrock,South Korea,Asia,3,3,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Sri Lanka,Asia,3,3,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Sweden,Europe,35,34,0.9714285714285714,0.9919082939986514,True,True,eligible
+50,strict_hardrock,Tajikistan,Asia,15,14,0.9333333333333333,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,Thailand,Asia,8,8,1.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+50,strict_hardrock,United States of America,North America,56,56,1.0,0.9673329812516503,True,True,eligible
+50,strict_hardrock,Uzbekistan,Asia,20,20,1.0,0.9364300451681258,True,False,eligible
+50,strict_hardrock,Vietnam,Asia,3,3,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Argentina,South America,11,11,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Australia,Oceania,59,59,1.0,0.9966365716986446,True,True,eligible
+50,inclusive_hardrock,Brazil,South America,37,37,1.0,0.9942656682183094,True,True,eligible
+50,inclusive_hardrock,Canada,North America,109,108,0.9908256880733946,0.9875125114399312,True,True,eligible
+50,inclusive_hardrock,China,Asia,68,67,0.9852941176470589,0.9861646299923359,True,True,eligible
+50,inclusive_hardrock,Finland,Europe,29,26,0.896551724137931,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Greece,Europe,1,1,1.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Greenland,North America,23,21,0.9130434782608695,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,India,Asia,18,18,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Indonesia,Asia,2,2,1.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Kazakhstan,Asia,51,51,1.0,0.9771641928643865,True,True,eligible
+50,inclusive_hardrock,Kyrgyzstan,Asia,25,25,1.0,0.9599246231155779,True,False,eligible
+50,inclusive_hardrock,Malaysia,Asia,1,1,1.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Mongolia,Asia,45,45,1.0,0.9858033573141487,True,True,eligible
+50,inclusive_hardrock,Mozambique,Africa,21,21,1.0,0.9787247454849182,True,False,eligible
+50,inclusive_hardrock,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Norway,Europe,27,24,0.8888888888888888,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Russia,Europe,103,103,1.0,0.9878858155766461,True,True,eligible
+50,inclusive_hardrock,South Korea,Asia,3,3,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Sri Lanka,Asia,3,3,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,Sweden,Europe,35,34,0.9714285714285714,0.9919082939986514,True,True,eligible
+50,inclusive_hardrock,Tajikistan,Asia,24,23,0.9583333333333334,0.9991223450939091,True,False,eligible
+50,inclusive_hardrock,Thailand,Asia,8,8,1.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+50,inclusive_hardrock,United States of America,North America,56,56,1.0,0.9673329812516503,True,True,eligible
+50,inclusive_hardrock,Uzbekistan,Asia,26,26,1.0,0.9364300451681258,True,False,eligible
+50,inclusive_hardrock,Vietnam,Asia,3,3,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+50,strict_all,Argentina,South America,23,22,0.9565217391304348,0.9887285075576342,True,False,eligible
+50,strict_all,Australia,Oceania,244,232,0.9508196721311475,0.9966365716986446,True,True,eligible
+50,strict_all,Brazil,South America,99,90,0.9090909090909091,0.9942656682183094,True,True,eligible
+50,strict_all,Canada,North America,151,150,0.9933774834437086,0.9875125114399312,True,True,eligible
+50,strict_all,China,Asia,182,174,0.9560439560439561,0.9861646299923359,True,True,eligible
+50,strict_all,Finland,Europe,31,28,0.9032258064516129,0.9956292388847023,True,False,eligible
+50,strict_all,Greece,Europe,21,19,0.9047619047619048,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+50,strict_all,Greenland,North America,24,22,0.9166666666666666,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+50,strict_all,India,Asia,75,66,0.88,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+50,strict_all,Indonesia,Asia,43,39,0.9069767441860465,0.9735096712821055,True,True,eligible
+50,strict_all,Kazakhstan,Asia,77,76,0.987012987012987,0.9771641928643865,True,True,eligible
+50,strict_all,Kyrgyzstan,Asia,27,27,1.0,0.9599246231155779,True,False,eligible
+50,strict_all,Malaysia,Asia,32,31,0.96875,0.9884953072963972,True,True,eligible
+50,strict_all,Mongolia,Asia,56,56,1.0,0.9858033573141487,True,True,eligible
+50,strict_all,Mozambique,Africa,40,38,0.95,0.9787247454849182,True,True,eligible
+50,strict_all,New Zealand,Oceania,21,12,0.5714285714285714,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+50,strict_all,Norway,Europe,28,24,0.8571428571428571,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+50,strict_all,Russia,Europe,111,111,1.0,0.9878858155766461,True,True,eligible
+50,strict_all,South Korea,Asia,25,21,0.84,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+50,strict_all,Sri Lanka,Asia,26,23,0.8846153846153846,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+50,strict_all,Sweden,Europe,38,36,0.9473684210526315,0.9919082939986514,True,True,eligible
+50,strict_all,Tajikistan,Asia,24,22,0.9166666666666666,0.9991223450939091,True,False,eligible
+50,strict_all,Thailand,Asia,23,22,0.9565217391304348,0.9968605100463679,True,False,eligible
+50,strict_all,United States of America,North America,121,121,1.0,0.9673329812516503,True,True,eligible
+50,strict_all,Uzbekistan,Asia,36,36,1.0,0.9364300451681258,True,True,eligible
+50,strict_all,Vietnam,Asia,34,30,0.8823529411764706,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Argentina,South America,6,6,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Australia,Oceania,16,16,1.0,0.9966365716986446,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Brazil,South America,22,22,1.0,0.9942656682183094,True,False,eligible
+50,strict_carbonatite_alkaline,Canada,North America,54,54,1.0,0.9875125114399312,True,True,eligible
+50,strict_carbonatite_alkaline,China,Asia,48,48,1.0,0.9861646299923359,True,True,eligible
+50,strict_carbonatite_alkaline,Finland,Europe,7,7,1.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Greece,Europe,0,0,0.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Greenland,North America,16,16,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,India,Asia,12,12,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Indonesia,Asia,0,0,0.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Kazakhstan,Asia,16,16,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Kyrgyzstan,Asia,8,8,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Malaysia,Asia,0,0,0.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Mongolia,Asia,22,22,1.0,0.9858033573141487,True,False,eligible
+50,strict_carbonatite_alkaline,Mozambique,Africa,5,5,1.0,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Norway,Europe,5,3,0.6,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Russia,Europe,85,85,1.0,0.9878858155766461,True,True,eligible
+50,strict_carbonatite_alkaline,South Korea,Asia,1,1,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Sri Lanka,Asia,1,1,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Sweden,Europe,4,3,0.75,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Tajikistan,Asia,5,5,1.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Thailand,Asia,0,0,0.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,United States of America,North America,24,24,1.0,0.9673329812516503,True,False,eligible
+50,strict_carbonatite_alkaline,Uzbekistan,Asia,2,2,1.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite_alkaline,Vietnam,Asia,2,2,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Argentina,South America,4,4,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Australia,Oceania,13,13,1.0,0.9966365716986446,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Brazil,South America,17,17,1.0,0.9942656682183094,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Canada,North America,32,32,1.0,0.9875125114399312,True,True,eligible
+50,strict_carbonatite,China,Asia,28,28,1.0,0.9861646299923359,True,False,eligible
+50,strict_carbonatite,Finland,Europe,5,5,1.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Greece,Europe,0,0,0.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Greenland,North America,6,6,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,India,Asia,11,11,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Indonesia,Asia,0,0,0.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Kazakhstan,Asia,1,1,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Kyrgyzstan,Asia,2,2,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Malaysia,Asia,0,0,0.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Mongolia,Asia,7,7,1.0,0.9858033573141487,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Mozambique,Africa,3,3,1.0,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,New Zealand,Oceania,1,1,1.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Norway,Europe,2,1,0.5,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Russia,Europe,33,33,1.0,0.9878858155766461,True,True,eligible
+50,strict_carbonatite,South Korea,Asia,1,1,1.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Sri Lanka,Asia,1,1,1.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Sweden,Europe,1,1,1.0,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Tajikistan,Asia,0,0,0.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Thailand,Asia,0,0,0.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,United States of America,North America,16,16,1.0,0.9673329812516503,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Uzbekistan,Asia,0,0,0.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+50,strict_carbonatite,Vietnam,Asia,2,2,1.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Argentina,South America,2,2,1.0,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Australia,Oceania,3,3,1.0,0.9966365716986446,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Brazil,South America,5,5,1.0,0.9942656682183094,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Canada,North America,23,23,1.0,0.9875125114399312,True,False,eligible
+50,strict_alkaline,China,Asia,21,21,1.0,0.9861646299923359,True,False,eligible
+50,strict_alkaline,Finland,Europe,2,2,1.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Greece,Europe,0,0,0.0,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Greenland,North America,11,11,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,India,Asia,1,1,1.0,0.9940225201749815,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Indonesia,Asia,0,0,0.0,0.9735096712821055,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Kazakhstan,Asia,15,15,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Kyrgyzstan,Asia,6,6,1.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Malaysia,Asia,0,0,0.0,0.9884953072963972,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Mongolia,Asia,15,15,1.0,0.9858033573141487,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Mozambique,Africa,2,2,1.0,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,New Zealand,Oceania,0,0,0.0,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Norway,Europe,3,2,0.6666666666666666,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Russia,Europe,53,53,1.0,0.9878858155766461,True,True,eligible
+50,strict_alkaline,South Korea,Asia,0,0,0.0,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Sri Lanka,Asia,0,0,0.0,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Sweden,Europe,3,2,0.6666666666666666,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Tajikistan,Asia,5,5,1.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Thailand,Asia,0,0,0.0,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,United States of America,North America,8,8,1.0,0.9673329812516503,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Uzbekistan,Asia,2,2,1.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+50,strict_alkaline,Vietnam,Asia,0,0,0.0,0.9950030284675954,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Argentina,South America,13,12,0.9230769230769231,0.9887285075576342,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Australia,Oceania,158,146,0.9240506329113924,0.9966365716986446,True,True,eligible
+50,strict_placer,Brazil,South America,55,46,0.8363636363636363,0.9942656682183094,True,True,eligible
+50,strict_placer,Canada,North America,7,7,1.0,0.9875125114399312,False,False,insufficient groups/coverage or map missing
+50,strict_placer,China,Asia,33,27,0.8181818181818182,0.9861646299923359,True,False,eligible
+50,strict_placer,Finland,Europe,0,0,0.0,0.9956292388847023,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Greece,Europe,3,2,0.6666666666666666,0.9506922055755737,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Greenland,North America,1,1,1.0,0.1718284867092376,False,False,insufficient groups/coverage or map missing
+50,strict_placer,India,Asia,54,45,0.8333333333333334,0.9940225201749815,True,True,eligible
+50,strict_placer,Indonesia,Asia,34,29,0.8529411764705882,0.9735096712821055,True,False,eligible
+50,strict_placer,Kazakhstan,Asia,13,13,1.0,0.9771641928643865,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Kyrgyzstan,Asia,0,0,0.0,0.9599246231155779,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Malaysia,Asia,28,27,0.9642857142857143,0.9884953072963972,True,False,eligible
+50,strict_placer,Mongolia,Asia,2,2,1.0,0.9858033573141487,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Mozambique,Africa,20,18,0.9,0.9787247454849182,False,False,insufficient groups/coverage or map missing
+50,strict_placer,New Zealand,Oceania,19,10,0.5263157894736842,0.9546215361725869,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Norway,Europe,0,0,0.0,0.9839143851355787,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Russia,Europe,3,3,1.0,0.9878858155766461,False,False,insufficient groups/coverage or map missing
+50,strict_placer,South Korea,Asia,22,18,0.8181818181818182,0.9554543153631991,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Sri Lanka,Asia,21,18,0.8571428571428571,0.9782934131736527,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Sweden,Europe,0,0,0.0,0.9919082939986514,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Tajikistan,Asia,1,1,1.0,0.9991223450939091,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Thailand,Asia,10,8,0.8,0.9968605100463679,False,False,insufficient groups/coverage or map missing
+50,strict_placer,United States of America,North America,50,50,1.0,0.9673329812516503,True,True,eligible
+50,strict_placer,Uzbekistan,Asia,2,2,1.0,0.9364300451681258,False,False,insufficient groups/coverage or map missing
+50,strict_placer,Vietnam,Asia,26,23,0.8846153846153846,0.9950030284675954,True,False,eligible
+25,strict_hardrock,Afghanistan,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Angola,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Antarctica,Antarctica,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Armenia,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Austria,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Bolivia,South America,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Burundi,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Chile,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Czechia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Egypt,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,France,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Germany,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Hungary,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Iran,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Italy,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Japan,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Libya,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Madagascar,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Malawi,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Mexico,North America,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Morocco,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Namibia,Africa,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,North Korea,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Peru,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Saudi Arabia,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Slovakia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,South Africa,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Spain,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Turkey,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Ukraine,Europe,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,United Kingdom,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Venezuela,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Zambia,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_hardrock,Zimbabwe,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Afghanistan,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Angola,Africa,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Antarctica,Antarctica,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Armenia,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Austria,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Bolivia,South America,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Burundi,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Chile,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Czechia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Egypt,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,France,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Germany,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Hungary,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Iran,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Italy,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Japan,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Libya,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Madagascar,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Malawi,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Mexico,North America,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Morocco,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Namibia,Africa,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,North Korea,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Peru,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Saudi Arabia,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Slovakia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,South Africa,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Spain,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Turkey,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Ukraine,Europe,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,United Kingdom,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Venezuela,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Zambia,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,inclusive_hardrock,Zimbabwe,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Afghanistan,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Angola,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Antarctica,Antarctica,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Armenia,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Austria,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Bangladesh,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Belgium,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Bolivia,South America,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Bosnia and Herzegovina,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Botswana,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Burundi,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Cameroon,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Chile,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Colombia,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Czechia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Democratic Republic of the Congo,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Denmark,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Egypt,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,France,Europe,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Germany,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Guinea,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Hungary,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Iran,Asia,13,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Iraq,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Italy,Europe,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Jamaica,North America,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Japan,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Kosovo,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Laos,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Liberia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Libya,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Madagascar,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Malawi,Africa,13,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Mauritania,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Mexico,North America,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Montenegro,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Morocco,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Myanmar,Asia,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Namibia,Africa,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,North Korea,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Peru,South America,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Philippines,Asia,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Poland,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Portugal,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Republic of Serbia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Romania,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Saudi Arabia,Asia,13,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Sierra Leone,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Slovakia,Europe,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Somalia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,South Africa,Africa,19,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Spain,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Switzerland,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Taiwan,Asia,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Togo,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Tunisia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Turkey,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Turkmenistan,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Ukraine,Europe,16,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,United Kingdom,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,United Republic of Tanzania,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Uruguay,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Venezuela,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Zambia,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_all,Zimbabwe,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Afghanistan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Angola,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Armenia,Asia,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Bolivia,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Burundi,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Czechia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Egypt,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,France,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Germany,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Italy,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Japan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Libya,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Madagascar,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Malawi,Africa,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Mexico,North America,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Morocco,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Namibia,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,North Korea,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Saudi Arabia,Asia,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,South Africa,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Spain,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Turkey,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Ukraine,Europe,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,United Kingdom,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Venezuela,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Zambia,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite_alkaline,Zimbabwe,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Afghanistan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Algeria,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Angola,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Bolivia,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Burundi,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Germany,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Malawi,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Mali,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Mauritania,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Mexico,North America,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Morocco,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Namibia,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,South Africa,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Spain,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Turkey,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Ukraine,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Venezuela,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Zambia,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_carbonatite,Zimbabwe,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Algeria,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Angola,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Armenia,Asia,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Bolivia,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Czechia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Egypt,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,France,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Italy,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Japan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Kenya,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Libya,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Madagascar,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Malawi,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Mali,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Mexico,North America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Namibia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,North Korea,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Saudi Arabia,Asia,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,South Africa,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Spain,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Ukraine,Europe,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,United Kingdom,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Venezuela,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_alkaline,Zambia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Bangladesh,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Burundi,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Colombia,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Democratic Republic of the Congo,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Denmark,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Egypt,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,France,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Germany,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Iraq,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Italy,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Japan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Liberia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Madagascar,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Malawi,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Mauritania,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Mexico,North America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Myanmar,Asia,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Namibia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Peru,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Philippines,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Republic of Serbia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Romania,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Sierra Leone,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,South Africa,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Spain,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Taiwan,Asia,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Turkey,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Turkmenistan,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Ukraine,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,United Kingdom,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Uruguay,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Venezuela,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+25,strict_placer,Zambia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Afghanistan,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Angola,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Antarctica,Antarctica,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Armenia,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Austria,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Bolivia,South America,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Burundi,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Chile,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Czechia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Egypt,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,France,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Germany,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Hungary,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Iran,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Italy,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Japan,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Libya,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Madagascar,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Malawi,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Mexico,North America,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Morocco,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Namibia,Africa,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,North Korea,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Peru,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Saudi Arabia,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Slovakia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,South Africa,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Spain,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Turkey,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Ukraine,Europe,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,United Kingdom,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Venezuela,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Zambia,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_hardrock,Zimbabwe,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Afghanistan,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Angola,Africa,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Antarctica,Antarctica,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Armenia,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Austria,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Bolivia,South America,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Burundi,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Chile,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Czechia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Egypt,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,France,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Germany,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Hungary,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Iran,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Italy,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Japan,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Libya,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Madagascar,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Malawi,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Mexico,North America,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Morocco,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Namibia,Africa,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,North Korea,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Peru,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Saudi Arabia,Asia,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Slovakia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,South Africa,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Spain,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Turkey,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Ukraine,Europe,12,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,United Kingdom,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Venezuela,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Zambia,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,inclusive_hardrock,Zimbabwe,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Afghanistan,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Angola,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Antarctica,Antarctica,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Armenia,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Austria,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Bangladesh,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Belgium,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Bolivia,South America,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Bosnia and Herzegovina,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Botswana,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Burundi,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Cameroon,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Chile,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Colombia,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Czechia,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Democratic Republic of the Congo,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Denmark,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Egypt,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,France,Europe,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Germany,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Guinea,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Hungary,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Iran,Asia,13,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Iraq,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Italy,Europe,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Jamaica,North America,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Japan,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Kosovo,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Laos,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Liberia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Libya,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Madagascar,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Malawi,Africa,13,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Mauritania,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Mexico,North America,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Montenegro,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Morocco,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Myanmar,Asia,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Namibia,Africa,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,North Korea,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Peru,South America,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Philippines,Asia,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Poland,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Portugal,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Republic of Serbia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Romania,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Saudi Arabia,Asia,13,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Sierra Leone,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Slovakia,Europe,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Somalia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,South Africa,Africa,19,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Spain,Europe,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Switzerland,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Taiwan,Asia,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Togo,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Tunisia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Turkey,Asia,15,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Turkmenistan,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Ukraine,Europe,16,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,United Kingdom,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,United Republic of Tanzania,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Uruguay,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Venezuela,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Zambia,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_all,Zimbabwe,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Afghanistan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Algeria,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Angola,Africa,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Armenia,Asia,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Bolivia,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Burundi,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Czechia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Egypt,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,France,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Germany,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Italy,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Japan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Libya,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Madagascar,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Malawi,Africa,10,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Mali,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Mexico,North America,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Morocco,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Namibia,Africa,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,North Korea,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Saudi Arabia,Asia,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,South Africa,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Spain,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Turkey,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Ukraine,Europe,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,United Kingdom,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Venezuela,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Zambia,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite_alkaline,Zimbabwe,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Afghanistan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Algeria,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Angola,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Bolivia,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Burundi,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Cabo Verde,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Democratic Republic of the Congo,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Gabon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Germany,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Ghana,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Guyana,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Ireland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Kenya,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Malawi,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Mali,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Mauritania,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Mexico,North America,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Morocco,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Namibia,Africa,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Paraguay,South America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Somalia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,South Africa,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Spain,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Syria,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Turkey,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Uganda,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Ukraine,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,United Arab Emirates,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,United Republic of Tanzania,Africa,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Venezuela,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Zambia,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_carbonatite,Zimbabwe,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Algeria,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Angola,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Armenia,Asia,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Bolivia,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Cameroon,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Czechia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Egypt,Africa,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,France,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Guinea,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Italy,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Japan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Kenya,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Libya,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Madagascar,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Malawi,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Mali,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Mauritania,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Mexico,North America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Namibia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Niger,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Nigeria,Africa,5,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,North Korea,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Portugal,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Romania,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Saudi Arabia,Asia,7,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,South Africa,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Spain,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Suriname,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Ukraine,Europe,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,United Kingdom,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Venezuela,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_alkaline,Zambia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Bangladesh,Asia,9,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Burundi,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Colombia,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Democratic Republic of the Congo,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Denmark,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Egypt,Africa,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,France,Europe,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Germany,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Iraq,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Italy,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Japan,Asia,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Liberia,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Madagascar,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Malawi,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Mauritania,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Mexico,North America,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Myanmar,Asia,11,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Namibia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Peru,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Philippines,Asia,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Poland,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Republic of Serbia,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Romania,Europe,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Sierra Leone,Africa,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,South Africa,Africa,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Spain,Europe,3,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Taiwan,Asia,8,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Turkey,Asia,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Turkmenistan,Asia,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Ukraine,Europe,4,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,United Kingdom,Europe,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Uruguay,South America,6,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Venezuela,South America,1,0,,,False,False,not mapped: below minimum pre-mapping group count for every target
+50,strict_placer,Zambia,Africa,2,0,,,False,False,not mapped: below minimum pre-mapping group count for every target

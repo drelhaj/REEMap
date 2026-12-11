@@ -1,0 +1,5 @@
+model,reference,articles,draws,difference_pp,ci95_low_pp,ci95_high_pp
+BGE_M3_concept,BGE_M3_anchor,46,10000,13.116927,2.812259,23.310741
+BGE_M3_concept,TFIDF_logistic,46,10000,3.074995,-10.266170,16.225962
+Qwen3_concept,Qwen3_anchor,46,10000,17.076345,5.026930,29.238963
+Qwen3_concept,TFIDF_logistic,46,10000,3.588298,-6.617626,13.929716

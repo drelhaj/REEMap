@@ -1,0 +1,10 @@
+region,split,descriptions,whitespace_words,geographic_groups
+Asia,train,11215,287684,7413
+Asia,validation,1558,40322,927
+Asia,test,1459,38900,927
+Canada,train,3067,92071,1000
+Canada,validation,317,9946,125
+Canada,test,456,13909,126
+USA,train,94399,2901960,12311
+USA,validation,10470,339423,1539
+USA,test,14396,445476,1539

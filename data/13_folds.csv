@@ -1,0 +1,225 @@
+﻿support_km,policy,scheme,country,train
+25,strict_hardrock,global_LOCO,Australia,Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,Brazil,Australia;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,Canada,Australia;Brazil;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,China,Australia;Brazil;Canada;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,Kazakhstan,Australia;Brazil;Canada;China;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,Mongolia,Australia;Brazil;Canada;China;Kazakhstan;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,Mozambique,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,Russia,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,Sweden,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;United States of America;Uzbekistan
+25,strict_hardrock,global_LOCO,United States of America,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;Uzbekistan
+25,strict_hardrock,global_LOCO,Uzbekistan,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America
+25,strict_hardrock,Asia_LOCO,China,Kazakhstan;Mongolia;Uzbekistan
+25,strict_hardrock,Asia_LOCO,Kazakhstan,China;Mongolia;Uzbekistan
+25,strict_hardrock,Asia_LOCO,Mongolia,China;Kazakhstan;Uzbekistan
+25,strict_hardrock,Asia_LOCO,Uzbekistan,China;Kazakhstan;Mongolia
+25,strict_hardrock,leave_continent_out,Mozambique,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,leave_continent_out,China,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,strict_hardrock,leave_continent_out,Kazakhstan,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,strict_hardrock,leave_continent_out,Mongolia,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,strict_hardrock,leave_continent_out,Uzbekistan,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,strict_hardrock,leave_continent_out,Russia,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;United States of America;Uzbekistan
+25,strict_hardrock,leave_continent_out,Sweden,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;United States of America;Uzbekistan
+25,strict_hardrock,leave_continent_out,Canada,Australia;Brazil;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;Uzbekistan
+25,strict_hardrock,leave_continent_out,United States of America,Australia;Brazil;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;Uzbekistan
+25,strict_hardrock,leave_continent_out,Australia,Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,leave_continent_out,Brazil,Australia;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,fixed_Asian_development,Australia,China;Kazakhstan;Mongolia
+25,strict_hardrock,fixed_Asian_development,Brazil,China;Kazakhstan;Mongolia
+25,strict_hardrock,fixed_Asian_development,Canada,China;Kazakhstan;Mongolia
+25,strict_hardrock,fixed_Asian_development,Mozambique,China;Kazakhstan;Mongolia
+25,strict_hardrock,fixed_Asian_development,Russia,China;Kazakhstan;Mongolia
+25,strict_hardrock,fixed_Asian_development,Sweden,China;Kazakhstan;Mongolia
+25,strict_hardrock,fixed_Asian_development,United States of America,China;Kazakhstan;Mongolia
+25,strict_hardrock,fixed_Asian_development,Uzbekistan,China;Kazakhstan;Mongolia
+25,strict_hardrock,exploratory_original_five,India,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,strict_hardrock,exploratory_original_five,Vietnam,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Australia,Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Brazil,Australia;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Canada,Australia;Brazil;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,China,Australia;Brazil;Canada;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Kazakhstan,Australia;Brazil;Canada;China;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Kyrgyzstan,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Mongolia,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Mozambique,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Russia,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Sweden,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Tajikistan,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+25,inclusive_hardrock,global_LOCO,United States of America,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Uzbekistan
+25,inclusive_hardrock,global_LOCO,Uzbekistan,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America
+25,inclusive_hardrock,Asia_LOCO,China,Kazakhstan;Kyrgyzstan;Mongolia;Tajikistan;Uzbekistan
+25,inclusive_hardrock,Asia_LOCO,Kazakhstan,China;Kyrgyzstan;Mongolia;Tajikistan;Uzbekistan
+25,inclusive_hardrock,Asia_LOCO,Kyrgyzstan,China;Kazakhstan;Mongolia;Tajikistan;Uzbekistan
+25,inclusive_hardrock,Asia_LOCO,Mongolia,China;Kazakhstan;Kyrgyzstan;Tajikistan;Uzbekistan
+25,inclusive_hardrock,Asia_LOCO,Tajikistan,China;Kazakhstan;Kyrgyzstan;Mongolia;Uzbekistan
+25,inclusive_hardrock,Asia_LOCO,Uzbekistan,China;Kazakhstan;Kyrgyzstan;Mongolia;Tajikistan
+25,inclusive_hardrock,leave_continent_out,Mozambique,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,leave_continent_out,China,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,inclusive_hardrock,leave_continent_out,Kazakhstan,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,inclusive_hardrock,leave_continent_out,Kyrgyzstan,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,inclusive_hardrock,leave_continent_out,Mongolia,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,inclusive_hardrock,leave_continent_out,Tajikistan,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,inclusive_hardrock,leave_continent_out,Uzbekistan,Australia;Brazil;Canada;Mozambique;Russia;Sweden;United States of America
+25,inclusive_hardrock,leave_continent_out,Russia,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,leave_continent_out,Sweden,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,leave_continent_out,Canada,Australia;Brazil;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Uzbekistan
+25,inclusive_hardrock,leave_continent_out,United States of America,Australia;Brazil;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Uzbekistan
+25,inclusive_hardrock,leave_continent_out,Australia,Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,leave_continent_out,Brazil,Australia;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,fixed_Asian_development,Australia,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Brazil,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Canada,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Kyrgyzstan,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Mozambique,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Russia,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Sweden,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Tajikistan,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,United States of America,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,fixed_Asian_development,Uzbekistan,China;Kazakhstan;Mongolia
+25,inclusive_hardrock,exploratory_original_five,India,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,inclusive_hardrock,exploratory_original_five,Vietnam,Australia;Brazil;Canada;China;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Argentina,Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Australia,Argentina;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Brazil,Argentina;Australia;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Canada,Argentina;Australia;Brazil;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,China,Argentina;Australia;Brazil;Canada;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Finland,Argentina;Australia;Brazil;Canada;China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Indonesia,Argentina;Australia;Brazil;Canada;China;Finland;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Kazakhstan,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Kyrgyzstan,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Malaysia,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Mongolia,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Mozambique,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Russia,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Sweden,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Tajikistan,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Thailand;United States of America;Uzbekistan
+25,strict_all,global_LOCO,Thailand,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;United States of America;Uzbekistan
+25,strict_all,global_LOCO,United States of America,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;Uzbekistan
+25,strict_all,global_LOCO,Uzbekistan,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America
+25,strict_all,Asia_LOCO,China,Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Tajikistan;Thailand;Uzbekistan
+25,strict_all,Asia_LOCO,Indonesia,China;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Tajikistan;Thailand;Uzbekistan
+25,strict_all,Asia_LOCO,Kazakhstan,China;Indonesia;Kyrgyzstan;Malaysia;Mongolia;Tajikistan;Thailand;Uzbekistan
+25,strict_all,Asia_LOCO,Kyrgyzstan,China;Indonesia;Kazakhstan;Malaysia;Mongolia;Tajikistan;Thailand;Uzbekistan
+25,strict_all,Asia_LOCO,Malaysia,China;Indonesia;Kazakhstan;Kyrgyzstan;Mongolia;Tajikistan;Thailand;Uzbekistan
+25,strict_all,Asia_LOCO,Mongolia,China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Tajikistan;Thailand;Uzbekistan
+25,strict_all,Asia_LOCO,Tajikistan,China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Thailand;Uzbekistan
+25,strict_all,Asia_LOCO,Thailand,China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Tajikistan;Uzbekistan
+25,strict_all,Asia_LOCO,Uzbekistan,China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Tajikistan;Thailand
+25,strict_all,leave_continent_out,Mozambique,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,leave_continent_out,China,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Indonesia,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Kazakhstan,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Kyrgyzstan,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Malaysia,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Mongolia,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Tajikistan,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Thailand,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Uzbekistan,Argentina;Australia;Brazil;Canada;Finland;Mozambique;Russia;Sweden;United States of America
+25,strict_all,leave_continent_out,Finland,Argentina;Australia;Brazil;Canada;China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,leave_continent_out,Russia,Argentina;Australia;Brazil;Canada;China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,leave_continent_out,Sweden,Argentina;Australia;Brazil;Canada;China;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,leave_continent_out,Canada,Argentina;Australia;Brazil;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;Uzbekistan
+25,strict_all,leave_continent_out,United States of America,Argentina;Australia;Brazil;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;Uzbekistan
+25,strict_all,leave_continent_out,Australia,Argentina;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,leave_continent_out,Argentina,Australia;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,leave_continent_out,Brazil,Australia;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,fixed_Asian_development,Argentina,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Australia,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Brazil,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Canada,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Finland,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Indonesia,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Kyrgyzstan,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Malaysia,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Mozambique,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Russia,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Sweden,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Tajikistan,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Thailand,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,United States of America,China;Kazakhstan;Mongolia
+25,strict_all,fixed_Asian_development,Uzbekistan,China;Kazakhstan;Mongolia
+25,strict_all,exploratory_original_five,India,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_all,exploratory_original_five,Vietnam,Argentina;Australia;Brazil;Canada;China;Finland;Indonesia;Kazakhstan;Kyrgyzstan;Malaysia;Mongolia;Mozambique;Russia;Sweden;Tajikistan;Thailand;United States of America;Uzbekistan
+25,strict_carbonatite_alkaline,global_LOCO,Brazil,Canada;China;Mongolia;Russia;United States of America
+25,strict_carbonatite_alkaline,global_LOCO,Canada,Brazil;China;Mongolia;Russia;United States of America
+25,strict_carbonatite_alkaline,global_LOCO,China,Brazil;Canada;Mongolia;Russia;United States of America
+25,strict_carbonatite_alkaline,global_LOCO,Mongolia,Brazil;Canada;China;Russia;United States of America
+25,strict_carbonatite_alkaline,global_LOCO,Russia,Brazil;Canada;China;Mongolia;United States of America
+25,strict_carbonatite_alkaline,global_LOCO,United States of America,Brazil;Canada;China;Mongolia;Russia
+25,strict_carbonatite_alkaline,leave_continent_out,China,Brazil;Canada;Russia;United States of America
+25,strict_carbonatite_alkaline,leave_continent_out,Mongolia,Brazil;Canada;Russia;United States of America
+25,strict_carbonatite_alkaline,leave_continent_out,Russia,Brazil;Canada;China;Mongolia;United States of America
+25,strict_carbonatite_alkaline,leave_continent_out,Canada,Brazil;China;Mongolia;Russia
+25,strict_carbonatite_alkaline,leave_continent_out,United States of America,Brazil;China;Mongolia;Russia
+25,strict_carbonatite_alkaline,leave_continent_out,Brazil,Canada;China;Mongolia;Russia;United States of America
+25,strict_carbonatite_alkaline,fixed_Asian_development,Brazil,China;Mongolia
+25,strict_carbonatite_alkaline,fixed_Asian_development,Canada,China;Mongolia
+25,strict_carbonatite_alkaline,fixed_Asian_development,Russia,China;Mongolia
+25,strict_carbonatite_alkaline,fixed_Asian_development,United States of America,China;Mongolia
+25,strict_carbonatite_alkaline,exploratory_original_five,Kazakhstan,Brazil;Canada;China;Mongolia;Russia;United States of America
+25,strict_carbonatite_alkaline,exploratory_original_five,India,Brazil;Canada;China;Mongolia;Russia;United States of America
+25,strict_carbonatite_alkaline,exploratory_original_five,Vietnam,Brazil;Canada;China;Mongolia;Russia;United States of America
+25,strict_carbonatite,global_LOCO,Canada,China;Russia
+25,strict_carbonatite,global_LOCO,China,Canada;Russia
+25,strict_carbonatite,global_LOCO,Russia,Canada;China
+25,strict_carbonatite,leave_continent_out,China,Canada;Russia
+25,strict_carbonatite,leave_continent_out,Russia,Canada;China
+25,strict_carbonatite,leave_continent_out,Canada,China;Russia
+25,strict_carbonatite,exploratory_original_five,Kazakhstan,Canada;China;Russia
+25,strict_carbonatite,exploratory_original_five,Mongolia,Canada;China;Russia
+25,strict_carbonatite,exploratory_original_five,India,Canada;China;Russia
+25,strict_carbonatite,exploratory_original_five,Vietnam,Canada;China;Russia
+25,strict_alkaline,global_LOCO,Canada,China;Russia
+25,strict_alkaline,global_LOCO,China,Canada;Russia
+25,strict_alkaline,global_LOCO,Russia,Canada;China
+25,strict_alkaline,leave_continent_out,China,Canada;Russia
+25,strict_alkaline,leave_continent_out,Russia,Canada;China
+25,strict_alkaline,leave_continent_out,Canada,China;Russia
+25,strict_alkaline,exploratory_original_five,Kazakhstan,Canada;China;Russia
+25,strict_alkaline,exploratory_original_five,Mongolia,Canada;China;Russia
+25,strict_alkaline,exploratory_original_five,India,Canada;China;Russia
+25,strict_placer,global_LOCO,Australia,Brazil;China;India;Indonesia;Malaysia;United States of America;Vietnam
+25,strict_placer,global_LOCO,Brazil,Australia;China;India;Indonesia;Malaysia;United States of America;Vietnam
+25,strict_placer,global_LOCO,China,Australia;Brazil;India;Indonesia;Malaysia;United States of America;Vietnam
+25,strict_placer,global_LOCO,India,Australia;Brazil;China;Indonesia;Malaysia;United States of America;Vietnam
+25,strict_placer,global_LOCO,Indonesia,Australia;Brazil;China;India;Malaysia;United States of America;Vietnam
+25,strict_placer,global_LOCO,Malaysia,Australia;Brazil;China;India;Indonesia;United States of America;Vietnam
+25,strict_placer,global_LOCO,United States of America,Australia;Brazil;China;India;Indonesia;Malaysia;Vietnam
+25,strict_placer,global_LOCO,Vietnam,Australia;Brazil;China;India;Indonesia;Malaysia;United States of America
+25,strict_placer,Asia_LOCO,China,India;Indonesia;Malaysia;Vietnam
+25,strict_placer,Asia_LOCO,India,China;Indonesia;Malaysia;Vietnam
+25,strict_placer,Asia_LOCO,Indonesia,China;India;Malaysia;Vietnam
+25,strict_placer,Asia_LOCO,Malaysia,China;India;Indonesia;Vietnam
+25,strict_placer,Asia_LOCO,Vietnam,China;India;Indonesia;Malaysia
+25,strict_placer,leave_continent_out,China,Australia;Brazil;United States of America
+25,strict_placer,leave_continent_out,India,Australia;Brazil;United States of America
+25,strict_placer,leave_continent_out,Indonesia,Australia;Brazil;United States of America
+25,strict_placer,leave_continent_out,Malaysia,Australia;Brazil;United States of America
+25,strict_placer,leave_continent_out,Vietnam,Australia;Brazil;United States of America
+25,strict_placer,leave_continent_out,United States of America,Australia;Brazil;China;India;Indonesia;Malaysia;Vietnam
+25,strict_placer,leave_continent_out,Australia,Brazil;China;India;Indonesia;Malaysia;United States of America;Vietnam
+25,strict_placer,leave_continent_out,Brazil,Australia;China;India;Indonesia;Malaysia;United States of America;Vietnam
+25,strict_placer,exploratory_original_five,Kazakhstan,Australia;Brazil;China;India;Indonesia;Malaysia;United States of America;Vietnam
+25,strict_placer,exploratory_original_five,Mongolia,Australia;Brazil;China;India;Indonesia;Malaysia;United States of America;Vietnam
+50,strict_hardrock,global_LOCO,Australia,Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,Brazil,Australia;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,Canada,Australia;Brazil;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,China,Australia;Brazil;Canada;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,Kazakhstan,Australia;Brazil;Canada;China;Mongolia;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,Mongolia,Australia;Brazil;Canada;China;Kazakhstan;Mozambique;Russia;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,Mozambique,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Russia;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,Russia,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Sweden;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,Sweden,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;United States of America;Uzbekistan
+50,strict_hardrock,global_LOCO,United States of America,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;Uzbekistan
+50,strict_hardrock,global_LOCO,Uzbekistan,Australia;Brazil;Canada;China;Kazakhstan;Mongolia;Mozambique;Russia;Sweden;United States of America
+50,strict_hardrock,Asia_LOCO,China,Kazakhstan;Mongolia;Uzbekistan
+50,strict_hardrock,Asia_LOCO,Kazakhstan,China;Mongolia;Uzbekistan
+50,strict_hardrock,Asia_LOCO,Mongolia,China;Kazakhstan;Uzbekistan
+50,strict_hardrock,Asia_LOCO,Uzbekistan,China;Kazakhstan;Mongolia
+50,strict_carbonatite_alkaline,global_LOCO,Brazil,Canada;China;Mongolia;Russia;United States of America
+50,strict_carbonatite_alkaline,global_LOCO,Canada,Brazil;China;Mongolia;Russia;United States of America
+50,strict_carbonatite_alkaline,global_LOCO,China,Brazil;Canada;Mongolia;Russia;United States of America
+50,strict_carbonatite_alkaline,global_LOCO,Mongolia,Brazil;Canada;China;Russia;United States of America
+50,strict_carbonatite_alkaline,global_LOCO,Russia,Brazil;Canada;China;Mongolia;United States of America
+50,strict_carbonatite_alkaline,global_LOCO,United States of America,Brazil;Canada;China;Mongolia;Russia

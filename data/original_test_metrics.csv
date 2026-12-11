@@ -1,0 +1,4 @@
+region,split,descriptions,masked_tokens,mlm_loss,masked_accuracy,masked_perplexity,model,condition,seed,selected_epoch
+Asia,test,1459,9906,2.9865283176630837,0.49899051080153445,19.816765417215123,Canadian_original,original,-1,0
+Canada,test,456,3144,2.431371827161949,0.5543893129770993,11.374475196052845,Canadian_original,original,-1,0
+USA,test,14396,117044,3.4319645093676208,0.4074706947814497,30.93735982370271,Canadian_original,original,-1,0

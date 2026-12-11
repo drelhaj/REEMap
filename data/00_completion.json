@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE",
+  "elapsed_seconds": 6679.381707668304,
+  "spatial_rows": {
+    "original": 272,
+    "strict": 272
+  },
+  "concept_models": [
+    "BGE_M3",
+    "Qwen3"
+  ],
+  "limitations": "Exploratory follow-up on previously examined countries. Weak abstract-cue labels are not independent expert judgements; test articles previously used for a different mineral benchmark; no guarantee of upstream or paraphrase overlap. Original MLM data gate unchanged. Strict footprint excludes known-name matches, not proof of leakage. No new occurrence labels. Frozen encoder projection only. Both seeds reported, not selected."
+}

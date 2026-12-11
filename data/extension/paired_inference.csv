@@ -1,0 +1,217 @@
+﻿section,contrast,model,reference,block_km,units,resampling_units,strata,delta,ci_low,ci_high,p_two_sided,test,p_holm_family
+global_country,primary,validated_blend_AllRegions_ensemble,tree_structured_multiscale,0,6,6,1,0.0,0.0,0.0,1.0,exact,1.0
+global_country,primary,validated_blend_AllRegions_ensemble,validated_blend_tfidf,0,6,6,1,0.0,0.0,0.0,1.0,exact,1.0
+global_country,primary,validated_blend_AllRegions_ensemble,validated_blend_random,0,6,6,1,0.0,0.0,0.0,1.0,exact,1.0
+global_country,primary,validated_blend_AllRegions_ensemble,validated_blend_Generic_DistilBERT,0,6,6,1,0.0,0.0,0.0,1.0,exact,1.0
+global_country,primary,validated_blend_AllRegions_ensemble,validated_blend_Original,0,6,6,1,0.0,0.0,0.0,1.0,exact,1.0
+global_country,primary,validated_blend_AllRegions_ensemble,density_broad_local,0,6,6,1,0.012570616837638389,-0.05503854632742239,0.1068864632322577,0.875,exact,1.0
+global_country,primary,tree_fusion_AllRegions_ensemble,tree_structured_multiscale,0,6,6,1,0.029833254090004716,-0.04940345614699929,0.08262166524878387,0.5,exact,1.0
+global_blocks,primary,validated_blend_AllRegions_ensemble,tree_structured_multiscale,100,396,294,6,0.0,0.0,0.0,1.0,exact,1.0
+global_blocks,primary,tree_fusion_AllRegions_ensemble,tree_structured_multiscale,100,396,294,6,0.02983325409000475,-0.008290216590833302,0.06875732043092524,0.137986201379862,Monte Carlo,0.413958604139586
+global_blocks,primary,tree_structured_multiscale,density_broad_local,100,396,294,6,0.01257061683763836,-0.04691650495190914,0.07668116084810639,0.6957304269573042,Monte Carlo,1.0
+global_blocks,primary,validated_blend_AllRegions_ensemble,tree_structured_multiscale,200,396,229,6,0.0,0.0,0.0,1.0,exact,1.0
+global_blocks,primary,tree_fusion_AllRegions_ensemble,tree_structured_multiscale,200,396,229,6,0.02983325409000475,-0.00972951976702718,0.06928525768283329,0.1760823917608239,Monte Carlo,0.5282471752824718
+global_blocks,primary,tree_structured_multiscale,density_broad_local,200,396,229,6,0.01257061683763836,-0.05163704548315377,0.08199238112278821,0.7167283271672833,Monte Carlo,1.0
+global_blocks,primary,validated_blend_AllRegions_ensemble,tree_structured_multiscale,400,396,140,6,0.0,0.0,0.0,1.0,exact,1.0
+global_blocks,primary,tree_fusion_AllRegions_ensemble,tree_structured_multiscale,400,396,140,6,0.02983325409000475,-0.008279595333355736,0.06891754327858994,0.18038196180381963,Monte Carlo,0.5411458854114589
+global_blocks,primary,tree_structured_multiscale,density_broad_local,400,396,140,6,0.012570616837638365,-0.054568504923925946,0.0892498846293695,0.7406259374062594,Monte Carlo,1.0
+national_blocks,original strict_hardrock,GLiM,GLiM_structured,100,107,78,2,-0.1208655876143561,-0.250561161130272,0.005592626849894261,0.0888911108889111,Monte Carlo,1.0
+national_blocks,original strict_hardrock,TFIDF,GLiM_structured,100,107,78,2,-0.09729064039408865,-0.21858963136857906,0.02830620402942111,0.14538546145385461,Monte Carlo,1.0
+national_blocks,original strict_hardrock,rules,GLiM_structured,100,107,78,2,-0.05964109781843771,-0.17544262408269548,0.053151098901098856,0.33996600339966004,Monte Carlo,1.0
+national_blocks,original strict_hardrock,random,GLiM_structured,100,107,78,2,-0.1020408163265306,-0.2112405523255814,0.008333333333333331,0.09199080091990801,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3,GLiM_structured,100,107,78,2,-0.03320724841660802,-0.14917870531743005,0.08161517440432325,0.5869413058694131,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3,GLiM_structured,100,107,78,2,-0.04728184377199156,-0.13444260023047477,0.03704312865497067,0.31886811318868113,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,GLiM_structured,100,107,78,2,-0.015943877551020405,-0.11157438354129531,0.08191562240825212,0.7535246475352465,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,GLiM_structured,100,107,78,2,-0.07006509500351864,-0.171033865273862,0.035702220817910975,0.22757724227577242,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3,100,107,78,2,0.01726337086558761,-0.08070548306875808,0.1250026743688489,0.748025197480252,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3_anchor,100,107,78,2,0.10692294159042927,0.04453866196861886,0.17378603464095874,0.0018998100189981002,Monte Carlo,0.030396960303969604
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3_pair,100,107,78,2,-0.0020012315270936023,-0.06597338288763781,0.0662131899613237,0.9359064093590641,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,TFIDF,100,107,78,2,0.08134676284306824,-0.02465330387205387,0.18989073347956903,0.14208579142085792,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3,100,107,78,2,-0.022783251231527087,-0.1272796846011132,0.08275880720195873,0.6938306169383062,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3_anchor,100,107,78,2,-0.06309377199155523,-0.12298520923520921,9.227317821064599e-05,0.0817918208179182,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3_pair,100,107,78,2,-0.07035098522167486,-0.15360257367941058,0.014354851388229633,0.1326867313268673,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,TFIDF,100,107,78,2,0.027225545390570004,-0.07266081871345027,0.12971363491684562,0.6139386061393861,Monte Carlo,1.0
+national_blocks,original strict_hardrock,GLiM,GLiM_structured,200,107,65,2,-0.12086558761435608,-0.24891848940533148,0.019097790507364924,0.11378862113788621,Monte Carlo,1.0
+national_blocks,original strict_hardrock,TFIDF,GLiM_structured,200,107,65,2,-0.09729064039408866,-0.2192466070837471,0.038030862390493504,0.1660833916608339,Monte Carlo,1.0
+national_blocks,original strict_hardrock,rules,GLiM_structured,200,107,65,2,-0.05964109781843772,-0.18603375286041188,0.07189202359727927,0.4086591340865913,Monte Carlo,1.0
+national_blocks,original strict_hardrock,random,GLiM_structured,200,107,65,2,-0.1020408163265306,-0.20032398582600194,0.0051694569528216135,0.08949105089491051,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3,GLiM_structured,200,107,65,2,-0.03320724841660802,-0.15332722234661889,0.08728474100476791,0.6079392060793921,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3,GLiM_structured,200,107,65,2,-0.04728184377199156,-0.1372496890423301,0.041859913264862374,0.33186681331866813,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,GLiM_structured,200,107,65,2,-0.01594387755102041,-0.11329966294313425,0.08481395826242838,0.7647235276472353,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,GLiM_structured,200,107,65,2,-0.07006509500351865,-0.17915716884507965,0.04469851576994432,0.2556744325567443,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3,200,107,65,2,0.01726337086558761,-0.08015972696893749,0.12206864707872771,0.7594240575942406,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3_anchor,200,107,65,2,0.10692294159042928,0.04255221233326371,0.17156349425340955,0.004199580041995801,Monte Carlo,0.06719328067193281
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3_pair,200,107,65,2,-0.0020012315270935953,-0.0617901672979798,0.06370442708333329,0.9395060493950604,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,TFIDF,200,107,65,2,0.08134676284306824,-0.027122727964366735,0.19048059543702892,0.15998400159984003,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3,200,107,65,2,-0.022783251231527097,-0.1375946999475891,0.08981224721941349,0.7198280171982802,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3_anchor,200,107,65,2,-0.06309377199155523,-0.1285284030932122,0.0022665432887777957,0.10438956104389562,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3_pair,200,107,65,2,-0.07035098522167488,-0.16547526713167657,0.023273857154352328,0.1947805219478052,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,TFIDF,200,107,65,2,0.02722554539057001,-0.07579342451005437,0.13584143978515467,0.6313368663133687,Monte Carlo,1.0
+national_blocks,original strict_hardrock,GLiM,GLiM_structured,400,107,44,2,-0.12086558761435608,-0.259617673992674,0.03791339949290328,0.14578542145785423,Monte Carlo,1.0
+national_blocks,original strict_hardrock,TFIDF,GLiM_structured,400,107,44,2,-0.09729064039408866,-0.2288935236511456,0.05814029487764097,0.21707829217078292,Monte Carlo,1.0
+national_blocks,original strict_hardrock,rules,GLiM_structured,400,107,44,2,-0.059641097818437724,-0.18393045794864726,0.08125808513060395,0.43195680431956807,Monte Carlo,1.0
+national_blocks,original strict_hardrock,random,GLiM_structured,400,107,44,2,-0.10204081632653061,-0.20362692888853232,0.0196078431372549,0.1232876712328767,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3,GLiM_structured,400,107,44,2,-0.03320724841660802,-0.16652412280701756,0.10721421072134386,0.6427357264273572,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3,GLiM_structured,400,107,44,2,-0.04728184377199155,-0.1370503854976424,0.047872340425531915,0.318359375,exact,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,GLiM_structured,400,107,44,2,-0.015943877551020415,-0.11622959838620943,0.09206113340039614,0.7825217478252174,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,GLiM_structured,400,107,44,2,-0.07006509500351865,-0.18810146685146684,0.05814046380486097,0.32296770322967705,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3,400,107,44,2,0.017263370865587616,-0.09385145582724008,0.13960562818222877,0.7927207279272073,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3_anchor,400,107,44,2,0.10692294159042927,0.03369574919379607,0.1741096902744148,0.013398660133986601,Monte Carlo,0.21437856214378562
+national_blocks,original strict_hardrock,BGE_M3_concept,BGE_M3_pair,400,107,44,2,-0.0020012315270935953,-0.06774637041636435,0.06893456404026256,0.9767023297670233,Monte Carlo,1.0
+national_blocks,original strict_hardrock,BGE_M3_concept,TFIDF,400,107,44,2,0.08134676284306826,-0.04088642300688274,0.19809058779761907,0.21487851214878512,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3,400,107,44,2,-0.022783251231527097,-0.14554315476190474,0.09958258776943842,0.7647235276472353,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3_anchor,400,107,44,2,-0.06309377199155525,-0.13694935764377522,0.0026903373962197455,0.12788721127887212,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,Qwen3_pair,400,107,44,2,-0.07035098522167488,-0.16856305432372504,0.025822642543859645,0.2211778822117788,Monte Carlo,1.0
+national_blocks,original strict_hardrock,Qwen3_concept,TFIDF,400,107,44,2,0.02722554539057002,-0.09500152972027973,0.14927440644336828,0.692030796920308,Monte Carlo,1.0
+national_blocks,original strict_carbonatite_alkaline,GLiM,GLiM_structured,100,35,29,2,0.13103070175438597,-0.025,0.2947724089635854,0.16796875,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,TFIDF,GLiM_structured,100,35,29,2,0.015899122807017545,-0.07291666666666667,0.11372957516339864,1.0,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,rules,GLiM_structured,100,35,29,2,0.021381578947368418,-0.11764705882352941,0.14285714285714285,1.0,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,random,GLiM_structured,100,35,29,2,-0.015350877192982455,-0.1285791401580875,0.09375,0.8125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3,GLiM_structured,100,35,29,2,0.2149122807017544,0.05952380952380953,0.3833393719806762,0.03125,exact,0.5
+national_blocks,original strict_carbonatite_alkaline,Qwen3,GLiM_structured,100,35,29,2,0.10964912280701755,-0.004554367201426018,0.24855472013366728,0.15625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,GLiM_structured,100,35,29,2,0.12582236842105263,-0.017857142857142856,0.2689438502673796,0.15625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,GLiM_structured,100,35,29,2,0.12582236842105263,-0.043303206699346404,0.29115017116036135,0.2109375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3,100,35,29,2,-0.08908991228070176,-0.22676373106060607,0.05357142857142857,0.27734375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_anchor,100,35,29,2,0.03919956140350877,-0.037037888071895425,0.11250243868450385,0.4375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_pair,100,35,29,2,0.09676535087719298,-0.020833333333333336,0.23116747181964564,0.2109375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,TFIDF,100,35,29,2,0.10992324561403508,-0.03094618055555556,0.25192760942760933,0.203125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3,100,35,29,2,0.016173245614035082,-0.16775428921568628,0.18973214285714285,0.8828125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3_anchor,100,35,29,2,-0.02357456140350877,-0.14583333333333331,0.09821665804002756,0.76953125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3_pair,100,35,29,2,0.008223684210526314,-0.11666666666666667,0.11760514567669163,0.96875,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,TFIDF,100,35,29,2,0.10992324561403508,-0.0625,0.2810005482456139,0.28515625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,GLiM,GLiM_structured,200,35,27,2,0.13103070175438597,-0.024627026847421577,0.2971364379084967,0.16796875,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,TFIDF,GLiM_structured,200,35,27,2,0.015899122807017545,-0.07844028520499108,0.12116866863142008,1.0,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,rules,GLiM_structured,200,35,27,2,0.021381578947368418,-0.11814331501831501,0.13260964912280676,1.0,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,random,GLiM_structured,200,35,27,2,-0.015350877192982455,-0.13333333333333333,0.09999999999999999,0.8125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3,GLiM_structured,200,35,27,2,0.2149122807017544,0.0625,0.3690521978021978,0.03125,exact,0.5
+national_blocks,original strict_carbonatite_alkaline,Qwen3,GLiM_structured,200,35,27,2,0.10964912280701755,-0.007936507936507936,0.2550134806713754,0.15625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,GLiM_structured,200,35,27,2,0.12582236842105263,-0.01936383928571427,0.2625080128205127,0.15625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,GLiM_structured,200,35,27,2,0.12582236842105263,-0.046875,0.2798350087412586,0.2109375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3,200,35,27,2,-0.08908991228070176,-0.22910485933503838,0.05476190476190476,0.27734375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_anchor,200,35,27,2,0.03919956140350877,-0.041666666666666664,0.10952380952380952,0.4375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_pair,200,35,27,2,0.09676535087719298,-0.02500744047619047,0.2216144149967679,0.2109375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,TFIDF,200,35,27,2,0.10992324561403508,-0.03680555555555556,0.24166666666666667,0.203125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3,200,35,27,2,0.016173245614035082,-0.1717032967032967,0.17761482007575743,0.8828125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3_anchor,200,35,27,2,-0.02357456140350877,-0.15486111111111112,0.09518691976127322,0.76953125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3_pair,200,35,27,2,0.008223684210526314,-0.1176485906862745,0.11253487561032315,0.96875,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,TFIDF,200,35,27,2,0.10992324561403508,-0.0674612152553329,0.2710117521367521,0.28515625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,GLiM,GLiM_structured,400,35,20,2,0.13103070175438597,0.0,0.2896825396825397,0.109375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,TFIDF,GLiM_structured,400,35,20,2,0.015899122807017545,-0.08333333333333333,0.13157894736842105,1.0,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,rules,GLiM_structured,400,35,20,2,0.021381578947368418,-0.125,0.14035087719298245,1.0,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,random,GLiM_structured,400,35,20,2,-0.015350877192982455,-0.13888888888888887,0.1111249999999998,0.8125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3,GLiM_structured,400,35,20,2,0.2149122807017544,0.05,0.4250032051282051,0.0625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3,GLiM_structured,400,35,20,2,0.10964912280701755,-0.024518403852769165,0.30357473544973546,0.3125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,GLiM_structured,400,35,20,2,0.12582236842105263,-0.02976190476190476,0.29166666666666663,0.25,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,GLiM_structured,400,35,20,2,0.12582236842105263,-0.017053345959595952,0.2642857142857143,0.140625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3,400,35,20,2,-0.08908991228070176,-0.2472411616161616,0.05416666666666666,0.2890625,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_anchor,400,35,20,2,0.03919956140350877,-0.04464657738095238,0.11459573412698394,0.4375,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_pair,400,35,20,2,0.09676535087719298,-0.042267583020050126,0.2560669191919191,0.28125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,BGE_M3_concept,TFIDF,400,35,20,2,0.10992324561403508,-0.03922961229946522,0.2694467703349282,0.25,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3,400,35,20,2,0.016173245614035082,-0.159939476284585,0.16060876623376621,0.875,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3_anchor,400,35,20,2,-0.02357456140350877,-0.16666666666666666,0.09861293859649121,0.76953125,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,Qwen3_pair,400,35,20,2,0.008223684210526314,-0.08333333333333333,0.0879120879120879,1.0,exact,1.0
+national_blocks,original strict_carbonatite_alkaline,Qwen3_concept,TFIDF,400,35,20,2,0.10992324561403508,-0.046130952380952384,0.25370114739974936,0.2265625,exact,1.0
+national_blocks,strict strict_hardrock,GLiM,GLiM_structured,100,105,77,2,-0.1558143800440206,-0.28077142295597485,-0.024619716905901142,0.031196880311968805,Monte Carlo,0.4991500849915009
+national_blocks,strict strict_hardrock,TFIDF,GLiM_structured,100,105,77,2,-0.06584739545121056,-0.19497275907552902,0.0676564226751538,0.34866513348665135,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,rules,GLiM_structured,100,105,77,2,-0.0983125458547322,-0.1983532453692228,-0.0005630306934945936,0.078857421875,exact,1.0
+national_blocks,strict strict_hardrock,random,GLiM_structured,100,105,77,2,-0.11284849596478355,-0.22059231019994205,0.003980757271335617,0.0856914308569143,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3,GLiM_structured,100,105,77,2,-0.07877842993396918,-0.20221674655642952,0.04237355228473621,0.21887811218878112,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3,GLiM_structured,100,105,77,2,-0.08363903154805574,-0.18764463610999188,0.016513362012847282,0.12758724127587243,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,GLiM_structured,100,105,77,2,-0.06451760821716801,-0.16276322602587592,0.03640353635513779,0.21707829217078292,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,GLiM_structured,100,105,77,2,-0.07547688921496697,-0.19033253533349112,0.04629797979797977,0.2598740125987401,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3,100,105,77,2,0.014260821716801169,-0.11242532467532466,0.14702753801076965,0.84001599840016,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3_anchor,100,105,77,2,0.05406272927366103,-0.01501497662185856,0.12602714377712915,0.14058594140585942,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3_pair,100,105,77,2,-0.02714600146735143,-0.10405190677966102,0.05349611452527036,0.5154484551544846,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,TFIDF,100,105,77,2,0.0013297872340425534,-0.13055964052287583,0.132750902992776,0.9875012498750125,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3,100,105,77,2,0.008162142333088773,-0.11,0.12920106359722575,0.8944105589441056,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3_anchor,100,105,77,2,-0.04220928099779898,-0.1082983117816092,0.029449250051809886,0.3174682531746825,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3_pair,100,105,77,2,-0.05621790168745415,-0.13865770188672485,0.028025119321922302,0.22957704229577042,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,TFIDF,100,105,77,2,-0.009629493763756432,-0.11595420152117447,0.09774338942307692,0.8699130086991301,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,GLiM,GLiM_structured,200,105,64,2,-0.15581438004402054,-0.2817987440191388,-0.01548049645390077,0.040495950404959506,Monte Carlo,0.6479352064793521
+national_blocks,strict strict_hardrock,TFIDF,GLiM_structured,200,105,64,2,-0.06584739545121056,-0.1976612669245648,0.07000371872887082,0.38206179382061795,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,rules,GLiM_structured,200,105,64,2,-0.0983125458547322,-0.20476615646258503,0.007738742236024836,0.114501953125,exact,1.0
+national_blocks,strict strict_hardrock,random,GLiM_structured,200,105,64,2,-0.11284849596478355,-0.2255116539953395,0.0018520671834625318,0.0871912808719128,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3,GLiM_structured,200,105,64,2,-0.07877842993396919,-0.21230593845725423,0.05110089098532494,0.2683731626837316,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3,GLiM_structured,200,105,64,2,-0.08363903154805576,-0.1884389676819344,0.010871111501751348,0.12109375,exact,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,GLiM_structured,200,105,64,2,-0.06451760821716801,-0.16879922849821746,0.044798787822751554,0.2596740325967403,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,GLiM_structured,200,105,64,2,-0.07547688921496698,-0.20285817805383022,0.04996048069164849,0.2957704229577042,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3,200,105,64,2,0.014260821716801177,-0.11972919700513364,0.15210069444444418,0.8500149985001499,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3_anchor,200,105,64,2,0.05406272927366104,-0.017325782110033022,0.12790910285749627,0.17218278172182783,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3_pair,200,105,64,2,-0.027146001467351428,-0.10714285714285714,0.05343809865900381,0.5814418558144185,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,TFIDF,200,105,64,2,0.0013297872340425516,-0.1350290422430315,0.13715081202935708,0.9893010698930107,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3,200,105,64,2,0.008162142333088783,-0.11393341740891667,0.1346186035389765,0.9055094490550945,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3_anchor,200,105,64,2,-0.04220928099779897,-0.115625,0.03633190028216437,0.36496350364963503,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3_pair,200,105,64,2,-0.05621790168745414,-0.1412377450980392,0.03403315684916525,0.2790720927907209,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,TFIDF,200,105,64,2,-0.009629493763756415,-0.11564463755546618,0.103818753129934,0.8715128487151285,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,GLiM,GLiM_structured,400,105,43,2,-0.15581438004402054,-0.2912710813492063,-0.0018472880691746737,0.0580941905809419,Monte Carlo,0.9295070492950704
+national_blocks,strict strict_hardrock,TFIDF,GLiM_structured,400,105,43,2,-0.06584739545121056,-0.22251552127785681,0.08473132750595173,0.44085591440855915,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,rules,GLiM_structured,400,105,43,2,-0.0983125458547322,-0.2031626794258373,0.00016680417743224614,0.1005859375,exact,1.0
+national_blocks,strict strict_hardrock,random,GLiM_structured,400,105,43,2,-0.11284849596478355,-0.2391010152757079,0.012500579777365484,0.13808619138086192,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3,GLiM_structured,400,105,43,2,-0.07877842993396919,-0.23335394929740017,0.06795069071854785,0.3419189453125,exact,1.0
+national_blocks,strict strict_hardrock,Qwen3,GLiM_structured,400,105,43,2,-0.08363903154805577,-0.201010101010101,0.016951099404489207,0.1396484375,exact,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,GLiM_structured,400,105,43,2,-0.06451760821716801,-0.16508179851046698,0.04678591008771926,0.2672732726727327,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,GLiM_structured,400,105,43,2,-0.07547688921496697,-0.21318471130215116,0.05824663363821135,0.3498650134986501,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3,400,105,43,2,0.014260821716801179,-0.1343547509119927,0.17568183541685817,0.8767123287671232,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3_anchor,400,105,43,2,0.05406272927366103,-0.022345866373584235,0.1326262846645835,0.23807619238076191,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,BGE_M3_pair,400,105,43,2,-0.02714600146735143,-0.10704628856220069,0.06708830130678597,0.6184381561843816,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,BGE_M3_concept,TFIDF,400,105,43,2,0.0013297872340425568,-0.14781231677763154,0.16315224953617807,0.9904009599040096,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3,400,105,43,2,0.008162142333088776,-0.13077628738822075,0.15404801520634095,0.9222077792220778,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3_anchor,400,105,43,2,-0.04220928099779897,-0.12267540594502031,0.03615938479623824,0.42730712890625,exact,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,Qwen3_pair,400,105,43,2,-0.05621790168745415,-0.13704811565017258,0.03800947609541356,0.2742725727427257,Monte Carlo,1.0
+national_blocks,strict strict_hardrock,Qwen3_concept,TFIDF,400,105,43,2,-0.009629493763756422,-0.13077050264550266,0.12584470934929495,0.8944105589441056,Monte Carlo,1.0
+national_blocks,strict strict_carbonatite_alkaline,GLiM,GLiM_structured,100,33,28,2,0.03615196078431372,-0.12051659125188538,0.1690068922305764,0.7265625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,TFIDF,GLiM_structured,100,33,28,2,0.029411764705882353,-0.13333333333333333,0.19215686274509802,0.9375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,rules,GLiM_structured,100,33,28,2,0.027573529411764705,-0.1215686274509804,0.15789473684210525,1.0,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,random,GLiM_structured,100,33,28,2,-0.03308823529411765,-0.19607843137254902,0.1285863095238093,0.65625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3,GLiM_structured,100,33,28,2,0.20955882352941177,0.002262443438914019,0.40896358543417366,0.15625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3,GLiM_structured,100,33,28,2,0.029411764705882353,-0.10476190476190475,0.16666666666666666,0.9375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,GLiM_structured,100,33,28,2,0.11948529411764705,-0.06282051282051282,0.2889035087719296,0.2890625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,GLiM_structured,100,33,28,2,0.08823529411764705,-0.09359728506787329,0.2552694465944272,0.46484375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3,100,33,28,2,-0.09007352941176469,-0.2715027573529412,0.10001811594202872,0.401611328125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_anchor,100,33,28,2,-0.016544117647058824,-0.14166666666666666,0.0888176169590643,0.77734375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_pair,100,33,28,2,-0.001838235294117651,-0.1392857142857143,0.13467267663644406,1.0,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,TFIDF,100,33,28,2,0.09007352941176472,-0.10294117647058823,0.27192982456140347,0.431640625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3,100,33,28,2,0.05882352941176472,-0.12777777777777777,0.23214810924369741,0.62890625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3_anchor,100,33,28,2,0.026960784313725495,-0.09523809523809523,0.14932707457983185,0.7080078125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3_pair,100,33,28,2,0.033700980392156854,-0.09743589743589742,0.14839350213769717,0.64453125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,TFIDF,100,33,28,2,0.058823529411764705,-0.1138888888888889,0.2235364145658262,0.626953125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,GLiM,GLiM_structured,200,33,26,2,0.03615196078431372,-0.1267003676470588,0.1776115938799762,0.7265625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,TFIDF,GLiM_structured,200,33,26,2,0.029411764705882353,-0.1358543417366947,0.19375,0.9375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,rules,GLiM_structured,200,33,26,2,0.027573529411764705,-0.12692460317460316,0.15,1.0,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,random,GLiM_structured,200,33,26,2,-0.03308823529411765,-0.2,0.1315880847953215,0.65625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3,GLiM_structured,200,33,26,2,0.20955882352941177,0.007139724310776934,0.39445175438596486,0.15625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3,GLiM_structured,200,33,26,2,0.029411764705882353,-0.10714285714285714,0.16666666666666666,0.9375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,GLiM_structured,200,33,26,2,0.11948529411764706,-0.06674208144796381,0.2833333333333333,0.2890625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,GLiM_structured,200,33,26,2,0.08823529411764708,-0.09615384615384616,0.24448579912734325,0.46484375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3,200,33,26,2,-0.09007352941176472,-0.26962316176470585,0.10197642543859645,0.401611328125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_anchor,200,33,26,2,-0.016544117647058824,-0.14104166666666665,0.08655260180995454,0.77734375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_pair,200,33,26,2,-0.001838235294117651,-0.1449579831932773,0.12860576923076922,1.0,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,TFIDF,200,33,26,2,0.0900735294117647,-0.10716036414565824,0.26785927887901567,0.431640625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3,200,33,26,2,0.05882352941176471,-0.125,0.22402597402597402,0.62890625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3_anchor,200,33,26,2,0.0269607843137255,-0.10150106837606837,0.1463096336607765,0.7080078125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3_pair,200,33,26,2,0.03370098039215687,-0.09701388888888887,0.14038541666666665,0.64453125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,TFIDF,200,33,26,2,0.05882352941176471,-0.11538461538461539,0.21394828216374262,0.626953125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,GLiM,GLiM_structured,400,33,19,2,0.03615196078431372,-0.13333333333333336,0.19047619047619047,0.7265625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,TFIDF,GLiM_structured,400,33,19,2,0.02941176470588236,-0.1690625,0.1825434981684981,0.9375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,rules,GLiM_structured,400,33,19,2,0.027573529411764698,-0.1461129148629149,0.15,1.0,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,random,GLiM_structured,400,33,19,2,-0.03308823529411765,-0.22174378051615903,0.13214285714285715,0.65625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3,GLiM_structured,400,33,19,2,0.2095588235294118,0.0,0.3915441176470588,0.15625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3,GLiM_structured,400,33,19,2,0.029411764705882353,-0.12394957983193278,0.17482517482517482,0.9375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,GLiM_structured,400,33,19,2,0.11948529411764705,-0.08597689075630252,0.3029017857142855,0.3125,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,GLiM_structured,400,33,19,2,0.08823529411764705,-0.08334790209790208,0.22058823529411764,0.44921875,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3,400,33,19,2,-0.09007352941176469,-0.2861174242424242,0.1420469497607655,0.44921875,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_anchor,400,33,19,2,-0.016544117647058824,-0.14804096638655462,0.1099131500426256,0.7890625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,BGE_M3_pair,400,33,19,2,-0.0018382352941176475,-0.14411764705882354,0.14576965778474396,1.0,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,BGE_M3_concept,TFIDF,400,33,19,2,0.0900735294117647,-0.11489918595896857,0.32563025210084034,0.47265625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3,400,33,19,2,0.058823529411764705,-0.11363636363636363,0.20277777777777778,0.6484375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3_anchor,400,33,19,2,0.02696078431372549,-0.12008138243335612,0.1517863612836439,0.724609375,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,Qwen3_pair,400,33,19,2,0.03370098039215687,-0.10067873303167421,0.13431525735294117,0.625,exact,1.0
+national_blocks,strict strict_carbonatite_alkaline,Qwen3_concept,TFIDF,400,33,19,2,0.058823529411764705,-0.11385044642857144,0.2288485054347826,0.626953125,exact,1.0
+article,balanced_accuracy,BGE_M3_concept,BGE_M3_anchor,0,46,46,3,0.13116926932716402,0.028122590129169074,0.23310740794293425,0.042495750424957505,Monte Carlo,0.21247875212478753
+article,balanced_accuracy,BGE_M3_concept,TFIDF_logistic,0,46,46,3,0.030749951802583365,-0.10266170233275496,0.1622596153846153,0.6964303569643036,Monte Carlo,1.0
+article,balanced_accuracy,BGE_M3_concept,BGE_M3_pair,0,46,46,3,0.15399074609600924,0.041975130133024875,0.26588165124349333,0.0327967203279672,Monte Carlo,0.1967803219678032
+article,balanced_accuracy,BGE_M3_concept,BGE_M3_frozen,0,46,46,3,0.05918642760748025,-0.10115011085405823,0.21103359359938303,0.4988501149885011,Monte Carlo,1.0
+article,balanced_accuracy,Qwen3_concept,Qwen3_anchor,0,46,46,3,0.17076344707923655,0.050269303065355694,0.2923896279159437,0.0108989101089891,Monte Carlo,0.0762923707629237
+article,balanced_accuracy,Qwen3_concept,TFIDF_logistic,0,46,46,3,0.035882976672450356,-0.06617625795257374,0.13929716117216107,0.5877412258774123,Monte Carlo,1.0
+article,balanced_accuracy,Qwen3_concept,Qwen3_pair,0,46,46,3,0.20112781954887216,0.0820073019086177,0.32088213321765946,0.0021997800219978004,Monte Carlo,0.017598240175982403
+article,balanced_accuracy,Qwen3_concept,Qwen3_frozen,0,46,46,3,0.1261085405822248,-0.019183174281858513,0.26325549450549446,0.14998500149985,Monte Carlo,0.5999400059994

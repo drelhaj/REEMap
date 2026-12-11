@@ -1,0 +1,9 @@
+﻿split,label,articles
+test,alkaline,13
+test,carbonatite,19
+test,placer,7
+test,weathering,14
+train,alkaline,15
+train,carbonatite,5
+train,placer,1
+train,weathering,8
